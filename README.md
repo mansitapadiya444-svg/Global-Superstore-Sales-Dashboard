@@ -12,7 +12,7 @@ Analyze business performance, find sales trends, understand customer behaviour a
 
 ## Dashboard Preview
 
-### 1. Executive Overview
+### 1. Excutive Overview
 ![Executive Overview](images/1-executive-overview.png)
 
 ### 2. Sales Analysis
